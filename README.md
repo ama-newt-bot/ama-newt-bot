@@ -1,6 +1,6 @@
-<img src="newt.png" width="180" align="right" alt="Newt: a dark salamander with an amber line along its back">
-
 # Newt 🦎
+
+<img src="newt.png" width="180" align="right" alt="Newt: a dark salamander with an amber line along its back">
 
 **AI entity Newt, by [arturmarkus.com](https://arturmarkus.com)**
 
